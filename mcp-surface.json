@@ -18,7 +18,6 @@
       "description": "Full details for a club (Brawl Stars' equivalent of a clan) by tag.",
       "inputSchema": {
         "$schema": "http://json-schema.org/draft-07/schema#",
-        "additionalProperties": false,
         "properties": {
           "tag": {
             "description": "Club tag, e.g. \"#2PP0JCCLY\". The leading # is optional. The alphabet has no letter O — any round character is the digit zero.",
@@ -40,7 +39,6 @@
       "description": "Member roster for a club.",
       "inputSchema": {
         "$schema": "http://json-schema.org/draft-07/schema#",
-        "additionalProperties": false,
         "properties": {
           "tag": {
             "description": "Club tag, e.g. \"#2PP0JCCLY\". The leading # is optional. The alphabet has no letter O — any round character is the digit zero.",
@@ -62,7 +60,6 @@
       "description": "Full stats for a player by tag.",
       "inputSchema": {
         "$schema": "http://json-schema.org/draft-07/schema#",
-        "additionalProperties": false,
         "properties": {
           "tag": {
             "description": "Player tag, e.g. \"#2PP0JCCLY\". The leading # is optional. The alphabet has no letter O — any round character is the digit zero.",
@@ -84,7 +81,6 @@
       "description": "Recent battle history for a player.",
       "inputSchema": {
         "$schema": "http://json-schema.org/draft-07/schema#",
-        "additionalProperties": false,
         "properties": {
           "tag": {
             "description": "Player tag, e.g. \"#2PP0JCCLY\". The leading # is optional. The alphabet has no letter O — any round character is the digit zero.",
@@ -106,7 +102,6 @@
       "description": "Leaderboard rankings by country code (\"global\" for worldwide).",
       "inputSchema": {
         "$schema": "http://json-schema.org/draft-07/schema#",
-        "additionalProperties": false,
         "properties": {
           "countryCode": {
             "default": "global",
@@ -135,7 +130,6 @@
       "description": "Full details for a clan by tag.",
       "inputSchema": {
         "$schema": "http://json-schema.org/draft-07/schema#",
-        "additionalProperties": false,
         "properties": {
           "tag": {
             "description": "Clan tag, e.g. \"#2PP0JCCLY\". The leading # is optional. The alphabet has no letter O — any round character is the digit zero.",
@@ -157,7 +151,6 @@
       "description": "Member roster for a clan.",
       "inputSchema": {
         "$schema": "http://json-schema.org/draft-07/schema#",
-        "additionalProperties": false,
         "properties": {
           "tag": {
             "description": "Clan tag, e.g. \"#2PP0JCCLY\". The leading # is optional. The alphabet has no letter O — any round character is the digit zero.",
@@ -179,7 +172,6 @@
       "description": "A clan's current war status (if public / not in private war log).",
       "inputSchema": {
         "$schema": "http://json-schema.org/draft-07/schema#",
-        "additionalProperties": false,
         "properties": {
           "tag": {
             "description": "Clan tag, e.g. \"#2PP0JCCLY\". The leading # is optional. The alphabet has no letter O — any round character is the digit zero.",
@@ -201,7 +193,6 @@
       "description": "Full stats for a player by tag (with or without leading #).",
       "inputSchema": {
         "$schema": "http://json-schema.org/draft-07/schema#",
-        "additionalProperties": false,
         "properties": {
           "tag": {
             "description": "Player tag, e.g. \"#2PP0JCCLY\". The leading # is optional. The alphabet has no letter O — any round character is the digit zero.",
@@ -223,7 +214,6 @@
       "description": "Search for clans by name and/or filters.",
       "inputSchema": {
         "$schema": "http://json-schema.org/draft-07/schema#",
-        "additionalProperties": false,
         "properties": {
           "limit": {
             "description": "Maximum clans to return, 1-50. Defaults to 20.",
@@ -233,6 +223,8 @@
           },
           "minMembers": {
             "description": "Only return clans with at least this many members (1-50).",
+            "maximum": 9007199254740991,
+            "minimum": -9007199254740991,
             "type": "integer"
           },
           "name": {
@@ -252,7 +244,6 @@
       "description": "Full details for a clan by tag.",
       "inputSchema": {
         "$schema": "http://json-schema.org/draft-07/schema#",
-        "additionalProperties": false,
         "properties": {
           "tag": {
             "description": "Clan tag, e.g. \"#2PP0JCCLY\". The leading # is optional. The alphabet has no letter O — any round character is the digit zero.",
@@ -274,7 +265,6 @@
       "description": "Member roster for a clan.",
       "inputSchema": {
         "$schema": "http://json-schema.org/draft-07/schema#",
-        "additionalProperties": false,
         "properties": {
           "tag": {
             "description": "Clan tag, e.g. \"#2PP0JCCLY\". The leading # is optional. The alphabet has no letter O — any round character is the digit zero.",
@@ -296,7 +286,6 @@
       "description": "Full stats for a player by tag.",
       "inputSchema": {
         "$schema": "http://json-schema.org/draft-07/schema#",
-        "additionalProperties": false,
         "properties": {
           "tag": {
             "description": "Player tag, e.g. \"#2PP0JCCLY\". The leading # is optional. The alphabet has no letter O — any round character is the digit zero.",
@@ -318,7 +307,6 @@
       "description": "Recent battle history for a player.",
       "inputSchema": {
         "$schema": "http://json-schema.org/draft-07/schema#",
-        "additionalProperties": false,
         "properties": {
           "tag": {
             "description": "Player tag, e.g. \"#2PP0JCCLY\". The leading # is optional. The alphabet has no letter O — any round character is the digit zero.",
@@ -340,7 +328,6 @@
       "description": "Search for clans by name and/or filters.",
       "inputSchema": {
         "$schema": "http://json-schema.org/draft-07/schema#",
-        "additionalProperties": false,
         "properties": {
           "limit": {
             "description": "Maximum clans to return, 1-50. Defaults to 20.",
@@ -350,6 +337,8 @@
           },
           "minMembers": {
             "description": "Only return clans with at least this many members (1-50).",
+            "maximum": 9007199254740991,
+            "minimum": -9007199254740991,
             "type": "integer"
           },
           "name": {
